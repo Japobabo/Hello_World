@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+int main(void) {
+    double a, b;
+
+    printf("Geben Sie die erste Zahl ein: ");
+    scanf("%lf", &a);
+
+    printf("Geben Sie die zweite Zahl ein: ");
+    scanf("%lf", &b);
+
+    printf("Summe: %.2f\n", a + b);
+    printf("Differenz: %.2f\n", a - b);
+    printf("Produkt: %.2f\n", a * b);
+
+    if (b != 0) {
+        printf("Quotient: %.2f\n", a / b);
+    } else {
+        printf("Division durch 0 ist nicht erlaubt.\n");
+    }
+
+    return 0;
+}
